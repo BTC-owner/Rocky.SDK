@@ -1,0 +1,21 @@
+{
+  "name": "@rocky-wallet/headless-provider",
+  "version": "0.1.0",
+  "description": "Non-custodial headless CIP-0103 provider for Rocky Wallet (canton_signMessage, canton_ledgerApi, canton_prepareExecute)",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "Apache-2.0"
+}
